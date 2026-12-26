@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://cwort.github.io/sitemap.xml
+Sitemap: https://docs.cwort.com/sitemap.xml
